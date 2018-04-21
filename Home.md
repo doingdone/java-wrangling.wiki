@@ -1,7 +1,7 @@
 Welcome to the java wiki!
 ## Base
 
-[Base](Base)
+[Base](base)
 
 ## Core
 
